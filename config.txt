@@ -1,0 +1,4 @@
+Application=DevOps Week 02
+Environment=Development
+Version=1.0
+Port=8080
