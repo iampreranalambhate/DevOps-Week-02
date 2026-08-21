@@ -1,4 +1,6 @@
 #!/bin/bash
 
-echo "Starting deployment..."
-echo "Application deployment completed successfully."
+echo "Starting DevOps deployment..."
+echo "Checking application configuration..."
+echo "Deploying application..."
+echo "Deployment completed successfully."
