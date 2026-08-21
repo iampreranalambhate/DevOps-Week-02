@@ -56,6 +56,12 @@ The project follows this workflow:
 9. Resolve merge conflicts
 10. Update README
 
+## Documentation Update
+
+This branch contains documentation improvements for the DevOps Week 02 project.
+
+The project demonstrates basic Git operations including branching, commits, merging, and pull requests.
+
 ## Author
 
 Prerana Lambhate
